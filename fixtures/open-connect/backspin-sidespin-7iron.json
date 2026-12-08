@@ -1,0 +1,26 @@
+{
+  "DeviceID": "Example Monitor",
+  "Units": "Yards",
+  "ShotNumber": 4,
+  "APIversion": "1",
+  "BallData": {
+    "Speed": 120.0,
+    "SpinAxis": 0,
+    "TotalSpin": 0,
+    "BackSpin": 7000,
+    "SideSpin": 500,
+    "HLA": -1.1,
+    "VLA": 16.3
+  },
+  "ClubData": {
+    "Speed": 90.0,
+    "AngleOfAttack": -4.5,
+    "FaceToTarget": -0.8,
+    "Path": 1.2,
+    "Loft": 21.0
+  },
+  "ShotDataOptions": {
+    "ContainsBallData": true,
+    "ContainsClubData": true
+  }
+}
