@@ -1,0 +1,15 @@
+{
+  "name": "@cloudlinks/shot-format",
+  "version": "0.1.0",
+  "description": "CloudLinks versioned shot format, relay protocol and GSPro Open Connect v1 conversion",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "src"]
+}

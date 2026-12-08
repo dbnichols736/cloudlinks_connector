@@ -1,0 +1,29 @@
+{
+  "name": "cloudlinks-connector",
+  "private": true,
+  "description": "CloudLinks bridge: connects launch monitors to the CloudLinks golf simulator",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "packages/shot-format",
+    "packages/bridge",
+    "packages/simulator"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -b packages/shot-format packages/bridge packages/simulator",
+    "typecheck": "tsc -b packages/shot-format packages/bridge packages/simulator",
+    "test": "vitest run",
+    "bridge": "tsx --conditions=source packages/bridge/src/cli.ts",
+    "sim": "tsx --conditions=source packages/simulator/src/cli.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/ws": "^8.5.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

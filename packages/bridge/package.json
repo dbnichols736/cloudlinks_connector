@@ -1,0 +1,22 @@
+{
+  "name": "@cloudlinks/bridge",
+  "version": "0.1.0",
+  "description": "Local bridge that receives GSPro Open Connect v1 shots and forwards them to the CloudLinks relay",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "cloudlinks-bridge": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist"],
+  "dependencies": {
+    "@cloudlinks/shot-format": "0.1.0",
+    "ws": "^8.18.0"
+  }
+}
